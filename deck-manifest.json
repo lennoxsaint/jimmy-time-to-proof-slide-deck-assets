@@ -1,0 +1,108 @@
+{
+  "renderer": "gemini-fallback",
+  "primary_attempted": "openai-imagegen",
+  "primary_failure": "invalid_api_key",
+  "model": "gemini-3.1-flash-image-preview",
+  "slides": [
+    {
+      "id": "01_cold_open",
+      "title": "Cold Open Proof Shock",
+      "text": "140M VIEWS / 90 DAYS",
+      "prompt": "Minimal premium 16:9 livestream slide, near-black editorial background, huge crisp text reading exactly \"140M VIEWS / 90 DAYS\", small secondary text \"TIME TO PROOF\", abstract glowing social proof dashboard silhouette, cinematic but restrained, high contrast, lots of negative space, designed for YouTube retention cold open. No logos, no watermarks, no extra text.",
+      "index": 1,
+      "file": "/Users/lennoxsaint/content-pipeline/2026-04-29-jimmy-time-to-proof/pre-production/visuals/imagegen-live-call-deck/slide_01_01_cold_open.png",
+      "raw_file": "/Users/lennoxsaint/content-pipeline/2026-04-29-jimmy-time-to-proof/pre-production/visuals/imagegen-live-call-deck/raw/slide_01_01_cold_open_raw.png",
+      "size": "1920x1080"
+    },
+    {
+      "id": "02_baseline_to_scale",
+      "title": "Baseline To Scale",
+      "text": "89 -> 60K",
+      "prompt": "Minimal premium 16:9 slide, black background, elegant proof timeline, large exact text \"89 -> 60K\", subtle second line \"JAN 26 TO 90 DAYS\", thin glowing line rising upward, one clean proof card showing 140M views without clutter. Sophisticated YouTube live-call visual, no logos, no watermarks, no extra text.",
+      "index": 2,
+      "file": "/Users/lennoxsaint/content-pipeline/2026-04-29-jimmy-time-to-proof/pre-production/visuals/imagegen-live-call-deck/slide_02_02_baseline_to_scale.png",
+      "raw_file": "/Users/lennoxsaint/content-pipeline/2026-04-29-jimmy-time-to-proof/pre-production/visuals/imagegen-live-call-deck/raw/slide_02_02_baseline_to_scale_raw.png",
+      "size": "1920x1080"
+    },
+    {
+      "id": "03_public_vs_confirm_live",
+      "title": "Public Proof Vs Confirm Live",
+      "text": "PROOF / CONFIRM LIVE",
+      "prompt": "Minimal 16:9 slide for a live interview ground-rules moment. Two clean columns with exact headings \"PUBLIC PROOF\" and \"CONFIRM LIVE\". Left column abstract check marks, right column question marks, restrained dark graphite background, white text with one red accent, premium editorial design, no tiny body copy, no logos, no watermark.",
+      "index": 3,
+      "file": "/Users/lennoxsaint/content-pipeline/2026-04-29-jimmy-time-to-proof/pre-production/visuals/imagegen-live-call-deck/slide_03_03_public_vs_confirm_live.png",
+      "raw_file": "/Users/lennoxsaint/content-pipeline/2026-04-29-jimmy-time-to-proof/pre-production/visuals/imagegen-live-call-deck/raw/slide_03_03_public_vs_confirm_live_raw.png",
+      "size": "1920x1080"
+    },
+    {
+      "id": "04_owned_audience_turn",
+      "title": "Owned Audience Turn",
+      "text": "PLATFORM LOSS -> OWNED AUDIENCE",
+      "prompt": "Minimal beautiful 16:9 slide, exact large text \"PLATFORM LOSS -> OWNED AUDIENCE\". Visual metaphor: one fading social profile card breaking apart on the left, one clean email-list asset card glowing on the right. Dark background, elegant red and white accents, serious founder-story tone, no logos, no watermarks, no extra text.",
+      "index": 4,
+      "file": "/Users/lennoxsaint/content-pipeline/2026-04-29-jimmy-time-to-proof/pre-production/visuals/imagegen-live-call-deck/slide_04_04_owned_audience_turn.png",
+      "raw_file": "/Users/lennoxsaint/content-pipeline/2026-04-29-jimmy-time-to-proof/pre-production/visuals/imagegen-live-call-deck/raw/slide_04_04_owned_audience_turn_raw.png",
+      "size": "1920x1080"
+    },
+    {
+      "id": "05_volume_question",
+      "title": "Volume Without Mythology",
+      "text": "179 POSTS?",
+      "prompt": "Minimal high-retention 16:9 slide, giant exact text \"179 POSTS?\" with the question mark emphasized, secondary exact text \"NORMAL OR MISLEADING?\". Abstract stack of post cards and reply bubbles in the center, dark premium background, restrained red accent, visually asks a live question instead of claiming a fact. No logos, no watermark, no extra text.",
+      "index": 5,
+      "file": "/Users/lennoxsaint/content-pipeline/2026-04-29-jimmy-time-to-proof/pre-production/visuals/imagegen-live-call-deck/slide_05_05_volume_question.png",
+      "raw_file": "/Users/lennoxsaint/content-pipeline/2026-04-29-jimmy-time-to-proof/pre-production/visuals/imagegen-live-call-deck/raw/slide_05_05_volume_question_raw.png",
+      "size": "1920x1080"
+    },
+    {
+      "id": "06_feedback_loop",
+      "title": "Time To Proof Loop",
+      "text": "ACTION -> SIGNAL -> NEXT MOVE",
+      "prompt": "Minimal 16:9 framework slide, exact large text \"ACTION -> SIGNAL -> NEXT MOVE\". Three glowing nodes connected in a loop, small label \"TIME TO PROOF\" at bottom. Very clean, premium, easy to read on YouTube, dark graphite background, white typography, subtle red highlight on SIGNAL. No logos, no watermark, no extra text.",
+      "index": 6,
+      "file": "/Users/lennoxsaint/content-pipeline/2026-04-29-jimmy-time-to-proof/pre-production/visuals/imagegen-live-call-deck/slide_06_06_feedback_loop.png",
+      "raw_file": "/Users/lennoxsaint/content-pipeline/2026-04-29-jimmy-time-to-proof/pre-production/visuals/imagegen-live-call-deck/raw/slide_06_06_feedback_loop_raw.png",
+      "size": "1920x1080"
+    },
+    {
+      "id": "07_conversation_engine",
+      "title": "Conversation Engine",
+      "text": "THE HIDDEN ENGINE",
+      "prompt": "Minimal premium 16:9 slide for comments and replies segment, exact large text \"THE HIDDEN ENGINE\". Visual: clean network of reply bubbles turning into signal sparks, one highlighted conversation thread leading to a proof marker. Dark editorial palette, quiet but magnetic, no logos, no watermark, no extra text.",
+      "index": 7,
+      "file": "/Users/lennoxsaint/content-pipeline/2026-04-29-jimmy-time-to-proof/pre-production/visuals/imagegen-live-call-deck/slide_07_07_conversation_engine.png",
+      "raw_file": "/Users/lennoxsaint/content-pipeline/2026-04-29-jimmy-time-to-proof/pre-production/visuals/imagegen-live-call-deck/raw/slide_07_07_conversation_engine_raw.png",
+      "size": "1920x1080"
+    },
+    {
+      "id": "08_offer_proof",
+      "title": "Offer Proof",
+      "text": "$47 OFFER / PROOF OR VANITY?",
+      "prompt": "Minimal 16:9 slide for monetization segment. Exact text \"$47 OFFER\" and secondary exact text \"PROOF OR VANITY?\". Visual: simple product card, small receipt/checkmark motif, attention flowing into owned asset, dark premium background, red accent, no fake brand names, no logos, no watermark, no extra text.",
+      "index": 8,
+      "file": "/Users/lennoxsaint/content-pipeline/2026-04-29-jimmy-time-to-proof/pre-production/visuals/imagegen-live-call-deck/slide_08_08_offer_proof.png",
+      "raw_file": "/Users/lennoxsaint/content-pipeline/2026-04-29-jimmy-time-to-proof/pre-production/visuals/imagegen-live-call-deck/raw/slide_08_08_offer_proof_raw.png",
+      "size": "1920x1080"
+    },
+    {
+      "id": "09_seven_day_challenge",
+      "title": "Seven Day Challenge",
+      "text": "7 DAYS / ONE PROOF LOOP",
+      "prompt": "Minimal beautiful 16:9 slide, exact large text \"7 DAYS / ONE PROOF LOOP\". Visual: seven elegant vertical day markers connected by one loop arrow, final marker glowing as proof. Premium YouTube live-call closer, dark background, white typography, subtle red highlight, no logos, no watermark, no extra text.",
+      "index": 9,
+      "file": "/Users/lennoxsaint/content-pipeline/2026-04-29-jimmy-time-to-proof/pre-production/visuals/imagegen-live-call-deck/slide_09_09_seven_day_challenge.png",
+      "raw_file": "/Users/lennoxsaint/content-pipeline/2026-04-29-jimmy-time-to-proof/pre-production/visuals/imagegen-live-call-deck/raw/slide_09_09_seven_day_challenge_raw.png",
+      "size": "1920x1080"
+    },
+    {
+      "id": "10_close",
+      "title": "Close",
+      "text": "REALITY EDITS STRATEGY",
+      "prompt": "Minimal cinematic 16:9 closing slide, exact large text \"REALITY EDITS STRATEGY\". Visual: a clean strategy board being refined by a red signal line, abstract evidence dots, calm decisive ending tone, dark graphite background, premium typography, no logos, no watermark, no extra text.",
+      "index": 10,
+      "file": "/Users/lennoxsaint/content-pipeline/2026-04-29-jimmy-time-to-proof/pre-production/visuals/imagegen-live-call-deck/slide_10_10_close.png",
+      "raw_file": "/Users/lennoxsaint/content-pipeline/2026-04-29-jimmy-time-to-proof/pre-production/visuals/imagegen-live-call-deck/raw/slide_10_10_close_raw.png",
+      "size": "1920x1080"
+    }
+  ]
+}
